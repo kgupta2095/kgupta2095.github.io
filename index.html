@@ -48,6 +48,16 @@
   .metric span{display:block;margin-top:.3rem;font-size:.8rem;color:var(--muted);line-height:1.4}
   .note{margin-top:.6rem;font-size:.76rem;color:var(--muted)}
 
+  .cases{display:grid;gap:1rem}
+  .case{border:1px solid var(--hairline);background:var(--surface);padding:1.2rem 1.3rem}
+  .case .tag{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+  .case h3{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:1.2rem;line-height:1.3;margin:.3rem 0 .15rem}
+  .case .where{font-size:.8rem;color:var(--muted);margin-bottom:.7rem}
+  .case dl{display:grid;grid-template-columns:7.5rem 1fr;gap:.45rem 1rem;font-size:.92rem}
+  .case dt{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-top:.2rem}
+  .case dd{color:var(--ink)}
+  .case dd b{font-weight:600}
+
   .role{display:grid;grid-template-columns:9rem 1fr;gap:1rem;padding:.5rem 0;border-top:1px solid var(--hairline);font-size:.92rem}
   .role:last-of-type{border-bottom:1px solid var(--hairline)}
   .role .when{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.78rem;color:var(--muted);padding-top:.15rem;font-variant-numeric:tabular-nums}
@@ -60,6 +70,8 @@
   @media (max-width:640px){
     .wrap{padding-top:2.5rem}
     .role{grid-template-columns:1fr;gap:.1rem}
+    .case dl{grid-template-columns:1fr;gap:.1rem}
+    .case dd{margin-bottom:.5rem}
   }
   @media (max-width:430px){ .metrics{grid-template-columns:1fr} }
 </style>
@@ -83,6 +95,59 @@
       <div class="metric"><b>4x</b><span>UK active users after the UK launch I led</span></div>
     </div>
     <p class="note">From product analytics and release records, rounded down.</p>
+  </section>
+
+  <section aria-label="Selected work">
+    <div class="sechead"><p class="kicker">Selected work</p><h2>Four decisions, and what came of them</h2></div>
+    <div class="cases">
+
+      <article class="case">
+        <p class="tag">Speed</p>
+        <h3>A new AI feature, from concept to live in 10 days</h3>
+        <p class="where">ShiftCare · AI Forms</p>
+        <dl>
+          <dt>Situation</dt><dd>Customers built every form in ShiftCare one field at a time, even when they already had the form as a document.</dd>
+          <dt>What I did</dt><dd>Took AI Forms, which builds a form from a typed prompt or an uploaded document, from concept to customer testing in 8 days and live on day 10.</dd>
+          <dt>Result</dt><dd><b>69%</b> of generated forms were approved in the first week. An engineering-built 64-prompt eval set later lifted field accuracy from 51.6% to <b>89.1%</b>.</dd>
+        </dl>
+      </article>
+
+      <article class="case">
+        <p class="tag">Commercial judgement</p>
+        <h3>Deciding who gets an expensive AI feature</h3>
+        <p class="where">ShiftCare · AI Client Summary</p>
+        <dl>
+          <dt>Situation</dt><dd>Carers needed to get up to speed on a client quickly, but a summary that invents a detail is worse than no summary.</dd>
+          <dt>What I did</dt><dd>Launched an LLM summary of a client's records with guardrails against hallucination and prompt injection, and filtering by the reader's role.</dd>
+          <dt>The call</dt><dd>The AI cost per account was too high to include in every plan, so I made it a Premium-only feature.</dd>
+          <dt>Result</dt><dd><b>68,000+</b> summaries generated since launch and <b>226,000+</b> reads in 90 days.</dd>
+        </dl>
+      </article>
+
+      <article class="case">
+        <p class="tag">AI product design</p>
+        <h3>Rules decide who is eligible, the model ranks</h3>
+        <p class="where">ShiftCare · AI autonomous rostering</p>
+        <dl>
+          <dt>Situation</dt><dd>Finding the right person to cover a shift means checking many rules by hand before anyone can choose.</dd>
+          <dt>What I did</dt><dd>Proposed the program and prototyped each of its 12 features end to end. In the first agent, business rules shortlist eligible staff, an LLM ranks them, and a rules-based fallback takes over if the model fails.</dd>
+          <dt>The call</dt><dd>One part added complexity and was delaying release. After studying how end users actually work, I parked it so the core could ship first.</dd>
+          <dt>Result</dt><dd>The agent is live with customers.</dd>
+        </dl>
+      </article>
+
+      <article class="case">
+        <p class="tag">Discovery</p>
+        <h3>A product I proposed after time in the field</h3>
+        <p class="where">ANAROCK · Post-call assistant for sales agents</p>
+        <dl>
+          <dt>Situation</dt><dd>I spent time with sales executives and their managers and saw what happened, and what got lost, after each customer call.</dd>
+          <dt>What I did</dt><dd>Proposed a post-call assistant from that research and launched it with a 12-person team.</dd>
+          <dt>Result</dt><dd><b>98.3%</b> adoption among sales agents in 3 months, with a support-ticket rate under 1%.</dd>
+        </dl>
+      </article>
+
+    </div>
   </section>
 
   <section aria-label="Experience">
