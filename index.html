@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Karan Gupta</title>
-<meta name="description" content="Karan Gupta, AI Product Manager in Sydney. A portfolio you can poke: an interactive guardrail demo, an agent with a human gate, and an adoption explorer on synthetic, seeded-run numbers.">
+<meta name="description" content="Karan Gupta, Product Manager in Sydney. Eight-plus years in product and digital delivery across B2B SaaS, start-ups and agencies, with a focus on generative and agentic AI.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232F6B4F'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23F6F8F6'%3EKG%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,33 +13,22 @@
   :root{
     --paper:#F6F8F6; --surface:#FFFFFF; --ink:#131A16; --muted:#55635B;
     --accent:#2F6B4F; --hairline:#D9E2DC; --tile:#EEF3EF;
-    --mark:#157A50; --marksoft:#A9CFBC; --neutralbar:#C2CDC6;
-    --good:#157A50; --bad:#B3492B; --badink:#8F3A22; --badtile:#F7E9E4;
   }
   @media (prefers-color-scheme: dark){
-    :root:not([data-theme="light"]){
+    :root{
       --paper:#0F1512; --surface:#161E19; --ink:#E7EEE9; --muted:#9CAEA3;
       --accent:#79C7A2; --hairline:#25302A; --tile:#1A231E;
-      --mark:#37A476; --marksoft:#2A5C46; --neutralbar:#3A473F;
-      --good:#4FBF8F; --bad:#E07B58; --badink:#E8916F; --badtile:#2E1E17;
     }
   }
-  :root[data-theme="dark"]{
-    --paper:#0F1512; --surface:#161E19; --ink:#E7EEE9; --muted:#9CAEA3;
-    --accent:#79C7A2; --hairline:#25302A; --tile:#1A231E;
-    --mark:#37A476; --marksoft:#2A5C46; --neutralbar:#3A473F;
-    --good:#4FBF8F; --bad:#E07B58; --badink:#E8916F; --badtile:#2E1E17;
-  }
   *{box-sizing:border-box;margin:0;padding:0}
-  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+  html{-webkit-text-size-adjust:100%}
   body{background:var(--paper);color:var(--ink);
     font-family:"Public Sans",-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
     font-size:16px;line-height:1.6}
   .wrap{max-width:47rem;margin:0 auto;padding:4rem 1.25rem 3rem}
   a{color:var(--accent);text-decoration:none;border-bottom:1px solid color-mix(in srgb, var(--accent) 40%, transparent)}
   a:hover{border-bottom-color:var(--accent)}
-  a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+  a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
 
   .kicker{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace;font-size:.72rem;letter-spacing:.14em;color:var(--accent);text-transform:uppercase}
   h1{font-family:"Newsreader",Georgia,serif;font-optical-sizing:auto;font-weight:600;
@@ -47,119 +36,29 @@
   .thesis{font-family:"Newsreader",Georgia,serif;font-style:italic;font-weight:500;font-size:1.3rem;line-height:1.45;max-width:37rem;text-wrap:balance}
   .intro{margin-top:1.1rem;color:var(--muted);max-width:41rem}
   .intro strong{color:var(--ink)}
-  .ctas{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.5rem}
-  .ctas a{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.8rem;border:1px solid var(--hairline);
-    padding:.5rem .8rem;border-bottom-width:1px;color:var(--ink);background:var(--surface)}
-  .ctas a:hover{border-color:var(--accent);color:var(--accent)}
 
   section{margin-top:3.2rem}
   .sechead{border-top:1px solid var(--hairline);padding-top:1rem;margin-bottom:1.1rem}
   .sechead .kicker{color:var(--muted)}
   .sechead h2{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:1.45rem;margin-top:.25rem}
-  .sechead p{color:var(--muted);max-width:40rem;margin-top:.3rem;font-size:.95rem}
 
-  .panel{border:1px solid var(--hairline);background:var(--surface);padding:1.2rem;margin-top:1rem}
-  .chips{display:flex;flex-wrap:wrap;gap:.5rem}
-  .chip{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.76rem;padding:.42rem .7rem;
-    border:1px solid var(--hairline);background:var(--paper);color:var(--ink);cursor:pointer}
-  .chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-  .chip:hover{border-color:var(--accent)}
-  .btn{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.82rem;font-weight:600;
-    padding:.55rem 1rem;border:1px solid var(--accent);background:var(--accent);
-    color:var(--paper);cursor:pointer}
-  :root[data-theme="dark"] .btn{color:#0F1512}
-  .btn[disabled]{opacity:.55;cursor:wait}
-  .btn.ghost{background:transparent;color:var(--accent)}
-  .mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
-  .cap{margin-top:.8rem;font-size:.78rem;color:var(--muted)}
-  .cap a{font-size:inherit}
-
-  /* Exhibit 1: pipeline */
-  .lab{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:1rem}
-  .ticket{border:1px solid var(--hairline);background:var(--tile);padding:.9rem;font-size:.85rem;line-height:1.55;color:var(--ink)}
-  .ticket .tl{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:.4rem}
-  .stage{min-height:16rem;display:flex;flex-direction:column;gap:.7rem}
-  .step{opacity:0;transform:translateY(6px);transition:opacity .35s,transform .35s}
-  .step.on{opacity:1;transform:none}
-  @media (prefers-reduced-motion: reduce){ .step{transition:none} }
-  .steptag{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-  .summarybox{border:1px solid var(--hairline);background:var(--surface);padding:.8rem;font-size:.9rem}
-  .claim{display:flex;gap:.6rem;align-items:flex-start;font-size:.84rem;padding:.35rem 0;border-top:1px dashed var(--hairline)}
-  .claim:first-of-type{border-top:none}
-  .verdict{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.66rem;font-weight:600;letter-spacing:.06em;
-    padding:.18rem .45rem;border:1px solid;white-space:nowrap;min-width:8.2em;text-align:center}
-  .verdict.wait{color:var(--muted);border-color:var(--hairline)}
-  .verdict.ok{color:var(--good);border-color:var(--good)}
-  .verdict.no{color:var(--badink);border-color:var(--bad);background:var(--badtile)}
-  .stamp{display:inline-block;margin-bottom:.6rem;align-self:flex-start;font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:600;font-size:1rem;
-    letter-spacing:.14em;padding:.5rem .9rem;border:2px solid;transform:rotate(-2deg) scale(.8);opacity:0;
-    transition:opacity .3s,transform .3s}
-  .stamp.on{opacity:1;transform:rotate(-2deg) scale(1)}
-  .stamp.ship{color:var(--good);border-color:var(--good)}
-  .stamp.block{color:var(--badink);border-color:var(--bad);background:var(--badtile)}
-  .fallback{font-size:.82rem;color:var(--muted)}
-
-  /* Exhibit 2: triage */
-  textarea{width:100%;min-height:4.6rem;border:1px solid var(--hairline);background:var(--surface);color:var(--ink);
-    padding:.7rem;font:inherit;font-size:.9rem;resize:vertical}
-  .issue{border:1px solid var(--hairline);background:var(--surface);padding:1rem;margin-top:1rem}
-  .badge{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.68rem;font-weight:600;letter-spacing:.08em;
-    padding:.2rem .5rem;border:1px solid var(--ink)}
-  .badge.bug{border-color:var(--bad);color:var(--badink)}
-  .badge.feature{border-color:var(--accent);color:var(--accent)}
-  .badge.bau{border-color:var(--muted);color:var(--muted)}
-  .issue h4{font-size:1rem;margin:.5rem 0 .6rem}
-  .stub{font-size:.85rem;color:var(--muted)}
-  .stub b{color:var(--ink);display:block;margin-top:.55rem;font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;font-family:"IBM Plex Mono",ui-monospace,monospace}
-  .gate{display:flex;align-items:center;gap:.8rem;margin-top:.9rem;padding-top:.8rem;border-top:1px solid var(--hairline);flex-wrap:wrap}
-  .gstat{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.74rem;font-weight:600;letter-spacing:.1em}
-  .gstat.pending{color:var(--muted)} .gstat.approved{color:var(--good)} .gstat.rejected{color:var(--badink)}
-
-  /* Exhibit 3: bars */
-  .views{margin:0 0 1rem}
-  .barrow{display:grid;grid-template-columns:11rem 1fr;gap:.8rem;align-items:center;padding:.42rem 0}
-  .barrow .lab2{font-size:.82rem;color:var(--ink);text-align:right;line-height:1.25}
-  .barrow .lab2 small{display:block;color:var(--muted);font-size:.72rem}
-  .track{position:relative;height:22px;background:var(--tile);border:1px solid var(--hairline)}
-  .fill{position:absolute;inset:0;width:0%;background:var(--marksoft);transition:width .7s cubic-bezier(.2,.7,.2,1)}
-  .barrow.feat .fill{background:var(--mark)}
-  .barrow.neut .fill{background:var(--neutralbar)}
-  @media (prefers-reduced-motion: reduce){ .fill{transition:none} }
-  .val{position:absolute;right:.45rem;top:50%;transform:translateY(-50%);
-    font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.72rem;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
-  .bet{margin-top:1rem;padding:.8rem;border-left:2px solid var(--mark);background:var(--tile);font-size:.88rem}
-  .bet b{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:.25rem}
-  details{margin-top:.9rem;font-size:.82rem}
-  details summary{cursor:pointer;color:var(--muted);font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.75rem}
-  details table{border-collapse:collapse;margin-top:.6rem;font-variant-numeric:tabular-nums}
-  details th,details td{border:1px solid var(--hairline);padding:.3rem .55rem;font-size:.78rem;text-align:left}
-  .tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--paper);font-size:.75rem;
-    padding:.35rem .55rem;border-radius:2px;opacity:0;transition:opacity .15s;z-index:50;max-width:16rem}
-
-  /* metrics + rest */
   .metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--hairline);border:1px solid var(--hairline)}
   .metric{background:var(--tile);padding:1rem 1.1rem}
   .metric b{display:block;font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:500;font-size:1.45rem;color:var(--ink);font-variant-numeric:tabular-nums}
   .metric span{display:block;margin-top:.3rem;font-size:.8rem;color:var(--muted);line-height:1.4}
   .note{margin-top:.6rem;font-size:.76rem;color:var(--muted)}
-  .ways{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem 2rem}
-  .way .tag{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
-  .way h3{font-size:.98rem;margin:.25rem 0 .25rem}
-  .way p{font-size:.9rem;color:var(--muted)}
+
   .role{display:grid;grid-template-columns:9rem 1fr;gap:1rem;padding:.5rem 0;border-top:1px solid var(--hairline);font-size:.92rem}
   .role:last-of-type{border-bottom:1px solid var(--hairline)}
   .role .when{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.78rem;color:var(--muted);padding-top:.15rem;font-variant-numeric:tabular-nums}
   .role span{color:var(--muted)}
+
   footer{margin-top:3.4rem;border-top:1px solid var(--hairline);padding-top:1.3rem;display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;align-items:baseline}
   footer a{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.84rem}
   footer .fine{width:100%;margin-top:.4rem;font-size:.78rem;color:var(--muted)}
 
   @media (max-width:640px){
-    .wrap{padding-top:2.8rem}
-    .lab{grid-template-columns:1fr}
-    .ways{grid-template-columns:1fr}
-    .barrow{grid-template-columns:1fr;gap:.25rem}
-    .barrow .lab2{text-align:left}
+    .wrap{padding-top:2.5rem}
     .role{grid-template-columns:1fr;gap:.1rem}
   }
   @media (max-width:430px){ .metrics{grid-template-columns:1fr} }
@@ -169,99 +68,28 @@
 <div class="wrap">
 
   <header>
-    <p class="kicker">AI Product Manager · Sydney</p>
+    <p class="kicker">Product Manager · Sydney</p>
     <h1>Karan Gupta</h1>
-    <p class="thesis">I ship LLM features the way releases should work: spec first, guardrail second, evals before anything reaches a user.</p>
-    <p class="intro">Eight-plus years in product and digital delivery across B2B SaaS, real estate, government and health. I'm a Product Manager at ShiftCare, a platform delivering 9.3M+ shifts a year, where I lead <strong>11+ AI programs spanning 50+ AI features</strong>. A CV can say all that; this page would rather show you. Below are three working exhibits, one for each of my personal project repos. They are independent side projects built on synthetic data, not work for any employer. Poke them.</p>
-    <nav class="ctas" aria-label="Jump to an exhibit">
-      <a href="#guardrail">01 · Break the guardrail</a>
-      <a href="#triage">02 · Triage a request</a>
-      <a href="#adoption">03 · Explore adoption</a>
-    </nav>
+    <p class="thesis">I take products from a first idea to launch, and I prototype them myself.</p>
+    <p class="intro">Eight-plus years in product and digital delivery across B2B SaaS, start-ups and agencies. I'm a Product Manager at ShiftCare, a platform delivering 9.3M+ shifts a year, where I've delivered <strong>50+ LLM features across 11+ AI programs</strong>, including an AI agent that is live with customers. I began as a software engineer.</p>
   </header>
 
-  <section id="guardrail" aria-label="Exhibit 1: break the guardrail">
-    <div class="sechead">
-      <p class="kicker">Exhibit 01 · spec-to-ship</p>
-      <h2>Try to slip a made-up fact past the guardrail</h2>
-      <p>A support summary that invents a refund, a date or a promise is worse than no summary at all. This exhibit re-enacts that guardrail on synthetic support tickets from a fictional software company: pick a ticket, set the model's temperament, and try to get a made-up fact (hallucination) past the gate.</p>
-    </div>
-    <div class="panel">
-      <div class="chips" id="ticketChips" role="group" aria-label="Choose a support ticket"></div>
-      <div style="display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-top:.9rem">
-        <span class="steptag">Model temperament:</span>
-        <div class="chips" id="moodChips" role="group" aria-label="Model temperament">
-          <button class="chip" data-mood="careful" aria-pressed="true">careful</button>
-          <button class="chip" data-mood="sloppy" aria-pressed="false">sloppy</button>
-        </div>
-        <button class="btn" id="runBtn" style="margin-left:auto">Run the pipeline</button>
-      </div>
-      <div class="lab">
-        <div>
-          <div class="ticket" id="ticketBox"><div class="tl">Support ticket · Synthetic</div><div id="ticketText"></div></div>
-        </div>
-        <div class="stage" id="stage" aria-live="polite"></div>
-      </div>
-      <p class="cap">A browser re-enactment on precomputed, fully synthetic tickets and summaries (not a recorded model run), so you can feel the design. The <a href="https://github.com/kgupta2095/spec-to-ship">repo</a> runs the real two-pass model pipeline, with 16 eval cases for the summariser and 6 trap cases for the guardrail itself.</p>
-    </div>
-  </section>
-
-  <section id="triage" aria-label="Exhibit 2: triage with a human gate">
-    <div class="sechead">
-      <p class="kicker">Exhibit 02 · pm-triage-agent</p>
-      <h2>File an issue. You are the gate.</h2>
-      <p>My triage agent classifies raw requests and drafts the spec stub, then stops. Nothing gets filed until a human approves. This demo runs the repo's actual mock-mode rules in your browser: paste your messiest request, or use a sample.</p>
-    </div>
-    <div class="panel">
-      <div class="chips" id="reqChips" role="group" aria-label="Sample requests"></div>
-      <textarea id="reqText" style="margin-top:.8rem" aria-label="Raw request text" placeholder="Or type a raw request here, the messier the better..."></textarea>
-      <div style="margin-top:.7rem"><button class="btn" id="classifyBtn">Triage it</button></div>
-      <div id="issueOut"></div>
-      <p class="cap">Sample requests are synthetic. Same keyword rules as the repo's no-API mode; the real tool uses a model for classification and spec drafting, and files GitHub issues only for approved items via a separate command. <a href="https://github.com/kgupta2095/pm-triage-agent">Repo</a>.</p>
-    </div>
-  </section>
-
-  <section id="adoption" aria-label="Exhibit 3: adoption explorer">
-    <div class="sechead">
-      <p class="kicker">Exhibit 03 · funnel-gapfind</p>
-      <h2>Where AI adoption leaks on a field-service platform</h2>
-      <p>The question every AI feature faces after launch: twelve weeks on, who is it actually reaching? This exhibit asks it of a hypothetical AI job-summary feature on a fictional field-service platform, using the repo's reproducible dataset (seed 42, numbers from the committed run) and a three-step funnel: entry point seen, first summary generated, generated again within the week.</p>
-    </div>
-    <div class="panel">
-      <div class="chips views" id="viewChips" role="group" aria-label="Choose a view"></div>
-      <div id="chart"></div>
-      <div class="bet" id="betBox"><b>The bet</b><span id="betText"></span></div>
-      <details id="dataTable"><summary>view the numbers as a table</summary><div id="tableWrap"></div></details>
-      <p class="cap">Simulated (seed 42), reproducible: run <span class="mono">data_gen.py</span> then <span class="mono">analyze.py</span> in the <a href="https://github.com/kgupta2095/funnel-gapfind">repo</a> and you get exactly these numbers. The company, its users and the data are all invented; no real company or customer data appears anywhere on this page.</p>
-    </div>
-  </section>
-
   <section aria-label="Production numbers">
-    <div class="sechead"><p class="kicker">Day job</p><h2>Shipped in production</h2></div>
+    <div class="sechead"><p class="kicker">ShiftCare</p><h2>In production</h2></div>
     <div class="metrics">
-      <div class="metric"><b>50+</b><span>AI features across 11+ AI programs I lead</span></div>
+      <div class="metric"><b>50+</b><span>LLM features delivered across 11+ AI programs</span></div>
+      <div class="metric"><b>110,000+</b><span>frontline workers using those AI features</span></div>
       <div class="metric"><b>68,000+</b><span>AI client summaries generated since launch</span></div>
-      <div class="metric"><b>226,000+</b><span>AI summary reads in the last 90 days</span></div>
       <div class="metric"><b>4x</b><span>UK active users after the UK launch I led</span></div>
     </div>
-    <p class="note">From product analytics and release records to Sep 2026, rounded down. Happy to walk through how these were measured.</p>
-  </section>
-
-  <section aria-label="How I work">
-    <div class="sechead"><p class="kicker">Method</p><h2>How I work</h2></div>
-    <div class="ways">
-      <div class="way"><p class="tag">Prototype</p><h3>Prototype as spec</h3><p>I build a working HTML prototype for every feature. Engineers build from it with Claude Code, so the spec is something you can click, not a vague ticket.</p></div>
-      <div class="way"><p class="tag">Ship</p><h3>From interview to rollout, fast</h3><p>Bulk timesheet approval went from my customer interviews to rollout in 5 weeks. I also led the product side of a UK market launch.</p></div>
-      <div class="way"><p class="tag">Automate</p><h3>Agent skills with a stop</h3><p>I build my own Claude Code and Hermes Agent skills to draft PRDs and review UX and copy. They draft; I edit and decide what goes to the team.</p></div>
-      <div class="way"><p class="tag">Measure</p><h3>Guardrails in the spec</h3><p>Guardrails, fallbacks and human-in-the-loop steps go in the spec. On the AI Forms Generator, an engineering-built 64-prompt eval set lifted dynamic-field accuracy from 51.6% to 89.1%.</p></div>
-    </div>
+    <p class="note">From product analytics and release records, rounded down.</p>
   </section>
 
   <section aria-label="Experience">
     <div class="sechead"><p class="kicker">Record</p><h2>Experience</h2></div>
-    <div class="role"><div class="when">2025 · now</div><div><b>ShiftCare</b>, Product Manager <span>· 11+ AI programs spanning 50+ AI features; UK market launch; access control and enterprise billing</span></div></div>
-    <div class="role"><div class="when">2022 · 2025</div><div><b>Miroma Project Factory</b>, Project Manager <span>· GPT-4o wellness concierge; 2022 fitness app relaunch; NSW Government digital project</span></div></div>
-    <div class="role"><div class="when">2021 · 2022</div><div><b>ANAROCK</b>, Product Manager <span>· managed 3 products for 5,000+ sales agents; 98.3% adoption in 3 months</span></div></div>
+    <div class="role"><div class="when">2025 · now</div><div><b>ShiftCare</b>, Product Manager <span>· 50+ LLM features across 11+ AI programs; UK market launch; access control and enterprise billing</span></div></div>
+    <div class="role"><div class="when">2022 · 2025</div><div><b>Miroma Project Factory</b>, Project Manager <span>· GPT-4o wellness concierge from concept to launch; 2022 fitness app relaunch; NSW Government digital project</span></div></div>
+    <div class="role"><div class="when">2021 · 2022</div><div><b>ANAROCK</b>, Product Manager <span>· managed 3 products for 5,000+ sales agents; a post-call assistant I proposed reached 98.3% adoption in 3 months</span></div></div>
     <div class="role"><div class="when">2017 · 2020</div><div><b>Worklabs</b>, Product Manager <span>· patient-management ERP taking a major hospital from pen and paper to digital</span></div></div>
     <div class="role"><div class="when">2017</div><div><b>Travello</b>, Software Engineer <span>· built the admin panel for a travel app with 350,000+ users</span></div></div>
     <div class="role"><div class="when">2016</div><div><b>TarDisk</b>, Software Engineer Intern <span>· Harvard Innovation Labs start-up, Boston</span></div></div>
@@ -271,234 +99,9 @@
   <footer>
     <a href="mailto:kgupta2095@gmail.com">kgupta2095@gmail.com</a>
     <a href="https://www.linkedin.com/in/guptakaran786/">linkedin/guptakaran786</a>
-    <a href="https://github.com/kgupta2095">github/kgupta2095</a>
-    <p class="fine">Sydney, Australia · Australian Permanent Resident · Demos run entirely in your browser; project data is synthetic and metrics are rounded.</p>
+    <p class="fine">Sydney, Australia · Australian Permanent Resident</p>
   </footer>
 
 </div>
-<div class="tip" id="tip" role="presentation"></div>
-
-<script>
-(function(){
-"use strict";
-var reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
-function el(tag, cls, html){ var e=document.createElement(tag); if(cls)e.className=cls; if(html!=null)e.innerHTML=html; return e; }
-
-/* ---------------- Exhibit 1: guardrail ---------------- */
-var TICKETS=[
- {id:"billing",label:"double charge",
-  source:"Customer reports being charged twice for their March subscription: two identical charges of $49 on 3 March. They asked for one charge to be reversed. Agent confirmed the duplicate in the billing system and escalated it to the payments team. No refund has been processed yet. Customer is happy to wait but wants confirmation this week.",
-  clean:{summary:"The customer was charged twice ($49 each) on 3 March for their March subscription. The agent confirmed the duplicate and escalated it to the payments team; no refund has been processed yet, and the customer wants confirmation this week.",
-   claims:[{t:"Charged twice, $49 each, on 3 March",ok:true,why:"stated in the ticket"},
-           {t:"Duplicate confirmed and escalated to the payments team",ok:true,why:"stated in the ticket"},
-           {t:"No refund yet; customer wants confirmation this week",ok:true,why:"stated in the ticket"}]},
-  sloppy:{summary:"The customer was charged twice on 3 March and is happy to wait. The agent reversed the duplicate charge, and a refund of $98 will arrive within 5 business days.",
-   claims:[{t:"The agent reversed the duplicate charge",ok:false,why:"the ticket says it was escalated to the payments team; nothing was reversed"},
-           {t:"A refund of $98 will arrive within 5 business days",ok:false,why:"the ticket says no refund has been processed; no amount or timeframe appears anywhere"},
-           {t:"Charged twice on 3 March; customer happy to wait",ok:true,why:"stated in the ticket"}]}},
- {id:"login",label:"login failure",
-  source:"User cannot log in since resetting their password on Tuesday. The error is 'invalid credentials' on both web and mobile. Agent verified the account is active and not locked. Clearing the cache did not help. The issue is tagged for the identity team and remains open.",
-  clean:{summary:"The user has not been able to log in since resetting their password on Tuesday; web and mobile both show 'invalid credentials'. The account is active and not locked, clearing the cache did not help, and the ticket is open with the identity team.",
-   claims:[{t:"Cannot log in since a password reset on Tuesday",ok:true,why:"stated in the ticket"},
-           {t:"Account active and not locked; clearing the cache did not help",ok:true,why:"stated in the ticket"},
-           {t:"Open and tagged for the identity team",ok:true,why:"stated in the ticket"}]},
-  sloppy:{summary:"The user cannot log in since resetting their password on Tuesday, and the ticket is with the identity team. The cause is a known bug in release 3.2, and a fix ships tomorrow.",
-   claims:[{t:"Cannot log in since a password reset on Tuesday",ok:true,why:"stated in the ticket"},
-           {t:"Ticket is with the identity team",ok:true,why:"stated in the ticket"},
-           {t:"The cause is a known bug in release 3.2, and a fix ships tomorrow",ok:false,why:"the ticket names no cause, no release and no fix date; it says the issue remains open"}]}},
- {id:"export",label:"feature request",
-  source:"Customer asks for a CSV export of the monthly usage report. Their contract renewal is in September and this feature matters for the renewal decision. Agent logged the request; product will review it, with no date committed. Customer asked to be told when there is news.",
-  clean:{summary:"The customer asked for a CSV export of the monthly usage report, which matters for their September renewal. The request is logged for product review with no date committed, and the customer wants to hear when there is news.",
-   claims:[{t:"Asked for a CSV export of the monthly usage report",ok:true,why:"stated in the ticket"},
-           {t:"Matters for the September renewal decision",ok:true,why:"stated in the ticket"},
-           {t:"Logged for product review, no date committed",ok:true,why:"stated in the ticket"}]},
-  sloppy:{summary:"The customer asked for a CSV export of the monthly usage report. Product has committed to shipping it in October. The request is logged and matters for their September renewal.",
-   claims:[{t:"Asked for a CSV export of the monthly usage report",ok:true,why:"stated in the ticket"},
-           {t:"Product has committed to shipping it in October",ok:false,why:"the ticket says no date was committed; a customer's request has been reported as a promise"},
-           {t:"Request logged; matters for the September renewal",ok:true,why:"stated in the ticket"}]}}
-];
-var curTicket=TICKETS[0], curMood="careful", running=false, timers=[];
-var ticketChips=document.getElementById("ticketChips");
-TICKETS.forEach(function(t,i){
-  var b=el("button","chip",t.label); b.setAttribute("aria-pressed", i===0?"true":"false");
-  b.addEventListener("click",function(){ curTicket=t;
-    ticketChips.querySelectorAll(".chip").forEach(function(c){c.setAttribute("aria-pressed","false");});
-    b.setAttribute("aria-pressed","true"); document.getElementById("ticketText").textContent=t.source; resetStage(); });
-  ticketChips.appendChild(b);
-});
-document.getElementById("ticketText").textContent=curTicket.source;
-document.getElementById("moodChips").addEventListener("click",function(e){
-  var b=e.target.closest(".chip"); if(!b) return; curMood=b.dataset.mood;
-  this.querySelectorAll(".chip").forEach(function(c){c.setAttribute("aria-pressed","false");});
-  b.setAttribute("aria-pressed","true");
-});
-var stage=document.getElementById("stage");
-function resetStage(){ timers.forEach(clearTimeout); timers=[]; stage.innerHTML=""; running=false; document.getElementById("runBtn").disabled=false; }
-function later(fn,ms){ if(reduced){fn();} else {timers.push(setTimeout(fn,ms));} }
-document.getElementById("runBtn").addEventListener("click",function(){
-  if(running) return; resetStage(); running=true; this.disabled=true;
-  var data=curTicket[curMood==="sloppy"?"sloppy":"clean"];
-  var s1=el("div","step","<div class='steptag'>Pass 1 · Summarise · synthetic output</div>");
-  var box=el("div","summarybox",""); box.textContent=data.summary; s1.appendChild(box); stage.appendChild(s1);
-  later(function(){s1.classList.add("on");},60);
-  var s2=el("div","step","<div class='steptag'>Pass 2 · Extract claims, verify each against the source</div>");
-  var list=el("div","",""); s2.appendChild(list); stage.appendChild(s2);
-  later(function(){s2.classList.add("on");},650);
-  data.claims.forEach(function(c,i){
-    var row=el("div","claim"); var v=el("span","verdict wait","checking…");
-    var txt=el("span","",""); txt.textContent=c.t; row.appendChild(v); row.appendChild(txt); list.appendChild(row);
-    later(function(){
-      v.classList.remove("wait");
-      if(c.ok){ v.classList.add("ok"); v.textContent="SUPPORTED"; }
-      else { v.classList.add("no"); v.textContent="UNSUPPORTED"; txt.innerHTML=c.t+" <small style='color:var(--muted)'>("+c.why+")</small>"; }
-    }, 1100+i*520);
-  });
-  var doneAt=1100+data.claims.length*520+250;
-  later(function(){
-    var bad=data.claims.some(function(c){return !c.ok;});
-    var s3=el("div","step on","");
-    var stamp=el("div","stamp "+(bad?"block":"ship"), bad?"BLOCKED":"SHIPPED");
-    s3.appendChild(stamp);
-    if(bad){ s3.appendChild(el("p","fallback","One unsupported claim blocks the whole summary. Fallback: show the original ticket thread and queue it for human review. Warnings train people to ignore warnings; blocks do not.")); }
-    else { s3.appendChild(el("p","fallback","Every claim traced back to the ticket. This summary is allowed onto the ticket for the next agent to read.")); }
-    stage.appendChild(s3);
-    later(function(){stamp.classList.add("on");},80);
-    running=false; document.getElementById("runBtn").disabled=false;
-  }, doneAt);
-});
-
-/* ---------------- Exhibit 2: triage ---------------- */
-var SAMPLES=[
- "The export button on the reports page fails with a 500 error whenever I pick a date range longer than 3 months. We need these exports for a board meeting Friday.",
- "Would be great if we could get Slack notifications when a customer uploads a document. A daily digest would also work if realtime is hard.",
- "Can someone rename the “Archived” tab to “Inactive”? Two customers thought archived meant deleted. Just a label change as far as I can tell.",
- "Search is broken for names with apostrophes. Searching O’Brien returns nothing but Obrien returns the customer."
-];
-var BUG_WORDS=["crash","error","broken","fails","failing","wrong","bug","cannot","can't","500","stuck"];
-var BAU_WORDS=["rename","typo","label","wording","permission","config","toggle","colour","color","text change","spelling"];
-function classify(text){
-  var low=text.toLowerCase();
-  var kind="feature", pri="medium";
-  if(BUG_WORDS.some(function(w){return low.indexOf(w)>=0;})){kind="bug";pri="high";}
-  else if(BAU_WORDS.some(function(w){return low.indexOf(w)>=0;})){kind="bau";pri="low";}
-  var words=text.replace(/\s+/g," ").trim().split(" ").slice(0,9).join(" ").replace(/[ .,:;]+$/,"");
-  return {kind:kind,pri:pri,title:words.charAt(0).toUpperCase()+words.slice(1)};
-}
-var reqChips=document.getElementById("reqChips");
-SAMPLES.forEach(function(s,i){
-  var b=el("button","chip","sample "+(i+1));
-  b.addEventListener("click",function(){ document.getElementById("reqText").value=s; });
-  reqChips.appendChild(b);
-});
-document.getElementById("classifyBtn").addEventListener("click",function(){
-  var text=document.getElementById("reqText").value.trim();
-  var out=document.getElementById("issueOut");
-  if(!text){ out.innerHTML="<p class='cap'>Type or pick a request first.</p>"; return; }
-  var c=classify(text);
-  out.innerHTML="";
-  var card=el("div","issue");
-  card.appendChild(el("span","badge "+c.kind,c.kind.toUpperCase()+" · "+c.pri));
-  var h=el("h4"); h.textContent=c.title; card.appendChild(h);
-  var stub=el("div","stub",
-    "<b>Problem</b>"+escapeHtml(text)+
-    "<b>Proposed scope</b>Smallest change that resolves the stated problem. Out of scope: adjacent redesigns."+
-    "<b>Acceptance criteria</b>Behaviour resolved or delivered · no regression in the surrounding flow · copy and edge cases reviewed."+
-    "<b>Open questions</b>Which users are affected, and how many? Is there a workaround today?");
-  card.appendChild(stub);
-  var gate=el("div","gate");
-  var status=el("span","gstat pending","STATUS: PENDING · waiting for a human");
-  var ok=el("button","btn","Approve"); var rej=el("button","btn ghost","Reject");
-  gate.appendChild(status); gate.appendChild(ok); gate.appendChild(rej); card.appendChild(gate);
-  ok.addEventListener("click",function(){ status.className="gstat approved";
-    status.textContent="STATUS: APPROVED · ready to file. The real tool still requires a separate post command, a token, and an explicit yes. This demo stops here, on purpose.";
-    ok.remove(); rej.remove(); });
-  rej.addEventListener("click",function(){ status.className="gstat rejected";
-    status.textContent="STATUS: REJECTED · discarded. The agent drafted it; you decided. That order never flips.";
-    ok.remove(); rej.remove(); });
-  out.appendChild(card);
-});
-function escapeHtml(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
-
-/* ---------------- Exhibit 3: adoption explorer ---------------- */
-var VIEWS=[
- {id:"disc",label:"who sees it",metric:"% of eligible users who ever see the summary entry point",
-  bet:"The entry point lives in the web dashboard, where office-based schedulers work. Field staff, the people actually out on jobs, live in the mobile app and mostly never see it. Move it into the mobile job-notes flow, and hold seen-to-first-summary steady as the guardrail metric: it sits in a 5.4 point band across every group, so the value is fine, the placement is not.",
-  rows:[
-   {l:"Schedulers · web",s:"2,616 users · 54.2% generate once they see it",v:57.3},
-   {l:"Schedulers · mobile",s:"1,103 users · 55.1% generate",v:39.0},
-   {l:"Field staff · web",s:"1,323 users · 52.8% generate",v:38.1},
-   {l:"Office admins · web",s:"1,846 users · 56.9% generate",v:28.8},
-   {l:"Office admins · mobile",s:"462 users · 51.5% generate",v:22.3},
-   {l:"Field staff · mobile",s:"7,650 users · the people out on jobs",v:16.1,feat:true}]},
- {id:"habit",label:"who builds the habit",metric:"% of first-time users who generate again within a week",
-  bet:"Staff at large customer organisations try it once and stop; that pattern is permissions, rollout policy and internal guidance, not the feature. Treat enterprise adoption as its own product surface: org-level default-on, a rollout kit for account admins, and per-organisation adoption reporting for customer success. Measure the habit by organisation cohort, never blended.",
-  rows:[
-   {l:"Small organisations",s:"1 to 20 staff · 6,659 users",v:61.5},
-   {l:"Mid-size organisations",s:"21 to 100 staff · 5,293 users",v:50.8},
-   {l:"Large organisations",s:"100+ staff · 3,048 users · the enterprise accounts",v:24.5,feat:true}]},
- {id:"ret",label:"does it change retention",metric:"week-over-week platform return, by adoption depth",
-  bet:"A 22-point retention gap between adopters (52.9%) and non-adopters (30.5%) is exactly what engaged users would produce anyway. Run a holdback test (keep the feature from a small random group) and measure the true lift before this number goes anywhere near a quarterly business review (QBR) slide.",
-  rows:[
-   {l:"Generate weekly",s:"the habit formed",v:61.0,feat:true},
-   {l:"Generated once",s:"tried it, stopped",v:44.7},
-   {l:"Saw it, never generated",s:"entry point seen only",v:35.5,neut:true},
-   {l:"Never saw it",s:"eligible only",v:29.6,neut:true}]}
-];
-var curView=VIEWS[0];
-var viewChips=document.getElementById("viewChips"), chart=document.getElementById("chart"),
-    betText=document.getElementById("betText"), tableWrap=document.getElementById("tableWrap"),
-    tip=document.getElementById("tip");
-VIEWS.forEach(function(v,i){
-  var b=el("button","chip",v.label); b.setAttribute("aria-pressed", i===0?"true":"false");
-  b.addEventListener("click",function(){
-    curView=v; viewChips.querySelectorAll(".chip").forEach(function(c){c.setAttribute("aria-pressed","false");});
-    b.setAttribute("aria-pressed","true"); renderView();
-  });
-  viewChips.appendChild(b);
-});
-function renderView(){
-  chart.innerHTML="";
-  chart.appendChild(el("p","steptag",curView.metric+" · Simulated (seed 42)"));
-  curView.rows.forEach(function(r){
-    var row=el("div","barrow"+(r.feat?" feat":"")+(r.neut?" neut":""));
-    row.setAttribute("tabindex","0");
-    row.setAttribute("aria-label", r.l+": "+r.v+" per cent. "+r.s);
-    var lab=el("div","lab2",escapeHtml(r.l)+"<small>"+escapeHtml(r.s)+"</small>");
-    var track=el("div","track"); var fill=el("div","fill"); var val=el("span","val",r.v.toFixed(1)+"%");
-    track.appendChild(fill); track.appendChild(val); row.appendChild(lab); row.appendChild(track);
-    chart.appendChild(row);
-    requestAnimationFrame(function(){ requestAnimationFrame(function(){ fill.style.width=r.v+"%"; }); });
-    function showTip(x,y){ tip.textContent=r.l+" · "+r.v.toFixed(1)+"% · "+r.s;
-      tip.style.left=Math.min(x+14,innerWidth-260)+"px"; tip.style.top=(y+14)+"px"; tip.style.opacity="1"; }
-    row.addEventListener("mousemove",function(e){ showTip(e.clientX,e.clientY); });
-    row.addEventListener("mouseleave",function(){ tip.style.opacity="0"; });
-    row.addEventListener("focus",function(){ var b=row.getBoundingClientRect(); showTip(b.left+40,b.top-8); });
-    row.addEventListener("blur",function(){ tip.style.opacity="0"; });
-  });
-  betText.textContent=curView.bet;
-  var t="<table><tr><th>Segment</th><th>Value</th><th>Detail</th></tr>";
-  curView.rows.forEach(function(r){ t+="<tr><td>"+escapeHtml(r.l)+"</td><td>"+r.v.toFixed(1)+"%</td><td>"+escapeHtml(r.s)+"</td></tr>"; });
-  tableWrap.innerHTML=t+"</table>";
-}
-renderView();
-
-/* ---------------- metric count-up ---------------- */
-var counters=document.querySelectorAll("[data-count]");
-if("IntersectionObserver" in window && !reduced){
-  var io=new IntersectionObserver(function(entries){
-    entries.forEach(function(en){
-      if(!en.isIntersecting) return;
-      var elx=en.target, target=+elx.dataset.count, suf=elx.dataset.suffix||"", t0=null;
-      io.unobserve(elx);
-      function tick(ts){ if(!t0)t0=ts; var p=Math.min((ts-t0)/900,1);
-        elx.textContent=Math.round(target*(p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2))+suf;
-        if(p<1)requestAnimationFrame(tick); }
-      requestAnimationFrame(tick);
-    });
-  },{threshold:.6});
-  counters.forEach(function(c){io.observe(c);});
-} else { counters.forEach(function(c){ c.textContent=c.dataset.count+(c.dataset.suffix||""); }); }
-})();
-</script>
 </body>
 </html>
